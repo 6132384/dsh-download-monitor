@@ -4,6 +4,7 @@
 
 - 适配 DSH `0.4.0-rc.1`：将 `engines.dsh` 从 `^0.3.0-rc.4` 更新为 `^0.4.0-rc.1`，修复升级 DSH 后插件因 `incompatible-version` 被整体跳过的问题。
 - 在 DSH `0.4.0-rc.1` 上重新验证：插件条目与 `download_file` 工具恢复激活，右侧栏标签、输入框入口、输入框下方进度条三个槽位均为 active；实际下载 2 MiB 文件内容校验一致。
+- 仓库迁移至 `Jinli66/dsh-download-monitor`，并发布 `v1.1.0` 标签、GitHub Release 与预构建安装包。
 - 下载与监视功能、权限和隐私行为无变化。
 
 ## v1.0.0 — 2026-12-19

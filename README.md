@@ -4,7 +4,11 @@
 
 **当前版本：v1.1.0**，要求 DSH `^0.4.0-rc.1`。v1.1.0 针对 DSH 0.4 更新了插件兼容声明，下载与监视功能保持不变；DSH `0.3.0-rc.4` 请使用 v1.0.0。
 
-仓库：<https://github.com/6132384/dsh-download-monitor>
+仓库：<https://github.com/Jinli66/dsh-download-monitor>
+
+## 安装
+
+在 DSH 的「插件 → 添加插件」中填入仓库地址 <https://github.com/Jinli66/dsh-download-monitor>，或克隆后填入本地目录。也可以在 [Releases](https://github.com/Jinli66/dsh-download-monitor/releases/latest) 下载 `dsh-download-monitor-1.1.0.tgz` 预构建包。安装后如界面未立即刷新，请重新打开窗口。
 
 ## 在哪里看
 

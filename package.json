@@ -3,6 +3,14 @@
   "version": "1.1.0",
   "private": true,
   "description": "Live HTTP(S) download progress in the DSH sidebar and under the composer, with a monitored download_file tool for agents.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jinli66/dsh-download-monitor.git"
+  },
+  "homepage": "https://github.com/Jinli66/dsh-download-monitor#readme",
+  "bugs": {
+    "url": "https://github.com/Jinli66/dsh-download-monitor/issues"
+  },
   "type": "module",
   "main": "./index.js",
   "exports": {
