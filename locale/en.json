@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Download monitor",
+    "description": "Adds a Download monitor entry to the right sidebar and composer tools, plus a compact progress bar under the composer while a download is active. Shows the file name, source, received and total bytes, percentage, live speed and time remaining, and lets the user cancel from the panel. Its download_file tool downloads HTTP(S) files for the agent; it does not measure git clone, package-manager, or other process traffic, and it changes no DSH permission or model settings."
+  }
+}

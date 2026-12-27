@@ -1,0 +1,3 @@
+- insert:
+    - id: download-monitor
+      name: '@local/dsh-download-monitor'
